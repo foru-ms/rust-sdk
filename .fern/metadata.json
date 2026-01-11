@@ -1,0 +1,14 @@
+{
+  "cliVersion": "3.37.3",
+  "generatorName": "fernapi/fern-rust-sdk",
+  "generatorVersion": "0.14.1",
+  "generatorConfig": {
+    "clientClassName": "ForumClient",
+    "crateName": "foru-ms-sdk",
+    "packageDescription": "SDK for the Foru.ms API",
+    "packageLicense": "MIT",
+    "packageRepository": "https://github.com/foru-ms/rust-sdk",
+    "packageDocumentation": "https://foru.ms"
+  },
+  "sdkVersion": "0.0.40"
+}
